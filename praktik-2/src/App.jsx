@@ -6,8 +6,8 @@ function App() {
   const [isLoggedIn, setIsLoggedIn] = useState(false);
 
   const userData = {
-    name: "RIRIN AMELIA BR SIREGAR",
-    email: "rierienamelia.4231250003@mhs.unimed.ac.id",
+    name: "FADILLA AMANAH",
+    email: "fadillaamanah80.4231250018@mhs.unimed.ac.id",
     avatar: "/site.svg",
     joinDate: "2023-01-15"
   };
